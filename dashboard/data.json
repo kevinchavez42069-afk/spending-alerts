@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "period_start": "2026-11-25",
-  "period_end": "2026-11-28",
+  "period_end": "2026-11-29",
   "categories": {
     "fixed_costs": {
       "rent": 0.0
     },
     "variable_needs": {
       "groceries": 24.1,
-      "gas": 15.45,
+      "gas": 44.59,
       "parking": 24.569999999999997,
       "subscriptions": 0.0
     },
     "variable_wants": {
-      "partying": 59.07,
-      "dining_out": 27.67,
+      "partying": 79.07,
+      "dining_out": 59.09,
       "slop": 0.0,
-      "gym": 0.0,
-      "misc_other": 296.09
+      "gym": 3.83,
+      "misc_other": 378.63000000000005
     }
   },
   "categories_detail": {
@@ -38,6 +38,11 @@
         }
       ],
       "gas": [
+        {
+          "name": "WAWA STORE",
+          "amount": 29.14,
+          "account": "Blue Cash Preferred\u00ae"
+        },
         {
           "name": "Sheetz",
           "amount": 15.45,
@@ -86,6 +91,11 @@
           "account": "SoFi Checking"
         },
         {
+          "name": "VINTAGE IRON",
+          "amount": 20.0,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
           "name": "AplPay VA ABC STORE",
           "amount": 21.05,
           "account": "Blue Cash Preferred\u00ae"
@@ -98,17 +108,33 @@
       ],
       "dining_out": [
         {
+          "name": "Chipotle Mexican Grill",
+          "amount": 31.42,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
           "name": "AplPay TST* VIBRISSAWINCHESTER",
           "amount": 27.67,
           "account": "Blue Cash Preferred\u00ae"
         }
       ],
       "slop": [],
-      "gym": [],
+      "gym": [
+        {
+          "name": "Vitamin Shoppe",
+          "amount": 3.83,
+          "account": "Blue Cash Preferred\u00ae"
+        }
+      ],
       "misc_other": [
         {
           "name": "BRIGHT BOX - NICK",
           "amount": 13.57,
+          "account": "SoFi Checking"
+        },
+        {
+          "name": "PICCADILLYS PUBLIC HOU",
+          "amount": 36.0,
           "account": "SoFi Checking"
         },
         {
@@ -117,9 +143,19 @@
           "account": "SoFi Checking"
         },
         {
-          "name": "PICCADILLYS PUBLIC HOU",
-          "amount": 32.0,
-          "account": "SoFi Checking"
+          "name": "Advance Auto Parts",
+          "amount": 29.46,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "CVSPHARMACY",
+          "amount": 20.79,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "PICTA PHOTO",
+          "amount": 28.29,
+          "account": "Blue Cash Preferred\u00ae"
         },
         {
           "name": "APPLE.COM/BILL INTERNET CHARGE",
@@ -161,14 +197,29 @@
       "account": "SoFi Checking"
     },
     {
+      "name": "PICCADILLYS PUBLIC HOU",
+      "amount": 36.0,
+      "account": "SoFi Checking"
+    },
+    {
       "name": "REMITONLINECOM RICHMON",
       "amount": 93.95,
       "account": "SoFi Checking"
     },
     {
-      "name": "PICCADILLYS PUBLIC HOU",
-      "amount": 32.0,
-      "account": "SoFi Checking"
+      "name": "Advance Auto Parts",
+      "amount": 29.46,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "CVSPHARMACY",
+      "amount": 20.79,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "PICTA PHOTO",
+      "amount": 28.29,
+      "account": "Blue Cash Preferred\u00ae"
     },
     {
       "name": "APPLE.COM/BILL INTERNET CHARGE",
@@ -204,20 +255,25 @@
   "accounts": [
     {
       "name": "SoFi Checking",
-      "balance": 2332.8,
+      "balance": 2283.23,
       "type": "depository",
       "subtype": "checking",
       "limit": null,
       "transactions": [
         {
-          "name": "UBR* PENDING.UBER.COM",
-          "amount": 13.98,
-          "category": "partying"
-        },
-        {
           "name": "BRIGHT BOX - NICK",
           "amount": 13.57,
           "category": "misc_other"
+        },
+        {
+          "name": "PICCADILLYS PUBLIC HOU",
+          "amount": 36.0,
+          "category": "misc_other"
+        },
+        {
+          "name": "UBR* PENDING.UBER.COM",
+          "amount": 13.98,
+          "category": "partying"
         },
         {
           "name": "City of Richmond/Parkh",
@@ -253,11 +309,6 @@
           "name": "City of Richmond/Parkh",
           "amount": 4.45,
           "category": "parking"
-        },
-        {
-          "name": "PICCADILLYS PUBLIC HOU",
-          "amount": 32.0,
-          "category": "misc_other"
         }
       ]
     },
@@ -271,11 +322,46 @@
     },
     {
       "name": "Blue Cash Preferred\u00ae",
-      "balance": 1566.38,
+      "balance": 1630.81,
       "type": "credit",
       "subtype": "credit card",
       "limit": 3000.0,
       "transactions": [
+        {
+          "name": "Advance Auto Parts",
+          "amount": 29.46,
+          "category": "misc_other"
+        },
+        {
+          "name": "CVSPHARMACY",
+          "amount": 20.79,
+          "category": "misc_other"
+        },
+        {
+          "name": "Chipotle Mexican Grill",
+          "amount": 31.42,
+          "category": "dining_out"
+        },
+        {
+          "name": "PICTA PHOTO",
+          "amount": 28.29,
+          "category": "misc_other"
+        },
+        {
+          "name": "VINTAGE IRON",
+          "amount": 20.0,
+          "category": "partying"
+        },
+        {
+          "name": "Vitamin Shoppe",
+          "amount": 3.83,
+          "category": "gym"
+        },
+        {
+          "name": "WAWA STORE",
+          "amount": 29.14,
+          "category": "gas"
+        },
         {
           "name": "Target",
           "amount": 16.14,
@@ -365,7 +451,7 @@
   "goals": {
     "target_checking_balance": 1500.0,
     "target_savings_balance": 3000.0,
-    "actual_checking_balance": 2332.8,
+    "actual_checking_balance": 2283.23,
     "actual_savings_balance": 151.82
   },
   "debt": {
@@ -385,7 +471,7 @@
       "account_keywords": [
         "BLUE CASH"
       ],
-      "current_balance": 1566.38
+      "current_balance": 1630.81
     }
   },
   "plans": [
