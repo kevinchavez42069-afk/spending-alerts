@@ -1,33 +1,54 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "period_start": "2026-11-25",
-  "period_end": "2026-11-29",
+  "period_end": "2026-12-01",
   "categories": {
     "fixed_costs": {
-      "rent": 0.0
+      "rent": 827.49
     },
     "variable_needs": {
-      "groceries": 24.1,
+      "groceries": 89.97,
       "gas": 44.59,
       "parking": 24.569999999999997,
       "subscriptions": 0.0
     },
     "variable_wants": {
       "partying": 79.07,
-      "dining_out": 59.09,
-      "slop": 0.0,
-      "gym": 3.83,
-      "misc_other": 378.63000000000005
+      "dining_out": 95.85000000000001,
+      "slop": 4.24,
+      "gym": 0.0,
+      "misc_other": 604.8199999999999
     }
   },
   "categories_detail": {
     "fixed_costs": {
-      "rent": []
+      "rent": [
+        {
+          "name": "AppFolio, Inc. F",
+          "amount": 2.49,
+          "account": "SoFi Checking"
+        },
+        {
+          "name": "CVA Properties L",
+          "amount": 825.0,
+          "account": "SoFi Checking"
+        }
+      ]
     },
     "variable_needs": {
       "groceries": [
         {
-          "name": "Target",
+          "name": "Aldi",
+          "amount": 22.21,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "Kroger",
+          "amount": 43.66,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "AplPay TARGET",
           "amount": 16.14,
           "account": "Blue Cash Preferred\u00ae"
         },
@@ -39,7 +60,7 @@
       ],
       "gas": [
         {
-          "name": "WAWA STORE",
+          "name": "AplPay WAWA 6623 662WINCHESTER",
           "amount": 29.14,
           "account": "Blue Cash Preferred\u00ae"
         },
@@ -91,7 +112,7 @@
           "account": "SoFi Checking"
         },
         {
-          "name": "VINTAGE IRON",
+          "name": "AplPay VINTAGE IRON",
           "amount": 20.0,
           "account": "Blue Cash Preferred\u00ae"
         },
@@ -109,8 +130,18 @@
       "dining_out": [
         {
           "name": "Chipotle Mexican Grill",
+          "amount": 14.07,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "Chipotle Mexican Grill",
           "amount": 31.42,
           "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "DOORDASH",
+          "amount": 22.69,
+          "account": "Delta SkyMiles\u00ae Gold Card"
         },
         {
           "name": "AplPay TST* VIBRISSAWINCHESTER",
@@ -118,18 +149,33 @@
           "account": "Blue Cash Preferred\u00ae"
         }
       ],
-      "slop": [],
-      "gym": [
+      "slop": [
         {
-          "name": "Vitamin Shoppe",
-          "amount": 3.83,
-          "account": "Blue Cash Preferred\u00ae"
+          "name": "ESSENTIAL EXPRESS",
+          "amount": 4.24,
+          "account": "SoFi Checking"
         }
       ],
+      "gym": [],
       "misc_other": [
+        {
+          "name": "LinkedIn",
+          "amount": 39.99,
+          "account": "SoFi Checking"
+        },
+        {
+          "name": "RH BROKERAGE DEPOSIT",
+          "amount": 139.78,
+          "account": "SoFi Checking"
+        },
         {
           "name": "BRIGHT BOX - NICK",
           "amount": 13.57,
+          "account": "SoFi Checking"
+        },
+        {
+          "name": "Lucid Software Inc.",
+          "amount": 15.0,
           "account": "SoFi Checking"
         },
         {
@@ -143,17 +189,32 @@
           "account": "SoFi Checking"
         },
         {
-          "name": "Advance Auto Parts",
+          "name": "FIL-A",
+          "amount": 18.59,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "URBAN FARMHOUSE MARKET AND CAF",
+          "amount": 9.0,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "AplPay ADVANCE AUTO",
           "amount": 29.46,
           "account": "Blue Cash Preferred\u00ae"
         },
         {
-          "name": "CVSPHARMACY",
+          "name": "AplPay THE VITAMIN SWINCHESTER",
+          "amount": 3.83,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "CVS",
           "amount": 20.79,
           "account": "Blue Cash Preferred\u00ae"
         },
         {
-          "name": "PICTA PHOTO",
+          "name": "AplPay PHOTOPRINT ONNEWARK DE",
           "amount": 28.29,
           "account": "Blue Cash Preferred\u00ae"
         },
@@ -192,8 +253,23 @@
   },
   "unmatched_transactions": [
     {
+      "name": "LinkedIn",
+      "amount": 39.99,
+      "account": "SoFi Checking"
+    },
+    {
+      "name": "RH BROKERAGE DEPOSIT",
+      "amount": 139.78,
+      "account": "SoFi Checking"
+    },
+    {
       "name": "BRIGHT BOX - NICK",
       "amount": 13.57,
+      "account": "SoFi Checking"
+    },
+    {
+      "name": "Lucid Software Inc.",
+      "amount": 15.0,
       "account": "SoFi Checking"
     },
     {
@@ -207,17 +283,32 @@
       "account": "SoFi Checking"
     },
     {
-      "name": "Advance Auto Parts",
+      "name": "FIL-A",
+      "amount": 18.59,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "URBAN FARMHOUSE MARKET AND CAF",
+      "amount": 9.0,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "AplPay ADVANCE AUTO",
       "amount": 29.46,
       "account": "Blue Cash Preferred\u00ae"
     },
     {
-      "name": "CVSPHARMACY",
+      "name": "AplPay THE VITAMIN SWINCHESTER",
+      "amount": 3.83,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "CVS",
       "amount": 20.79,
       "account": "Blue Cash Preferred\u00ae"
     },
     {
-      "name": "PICTA PHOTO",
+      "name": "AplPay PHOTOPRINT ONNEWARK DE",
       "amount": 28.29,
       "account": "Blue Cash Preferred\u00ae"
     },
@@ -255,14 +346,44 @@
   "accounts": [
     {
       "name": "SoFi Checking",
-      "balance": 2283.23,
+      "balance": 455.74,
       "type": "depository",
       "subtype": "checking",
       "limit": null,
       "transactions": [
         {
+          "name": "AppFolio, Inc. F",
+          "amount": 2.49,
+          "category": "rent"
+        },
+        {
+          "name": "CVA Properties L",
+          "amount": 825.0,
+          "category": "rent"
+        },
+        {
+          "name": "ESSENTIAL EXPRESS",
+          "amount": 4.24,
+          "category": "slop"
+        },
+        {
+          "name": "LinkedIn",
+          "amount": 39.99,
+          "category": "misc_other"
+        },
+        {
+          "name": "RH BROKERAGE DEPOSIT",
+          "amount": 139.78,
+          "category": "misc_other"
+        },
+        {
           "name": "BRIGHT BOX - NICK",
           "amount": 13.57,
+          "category": "misc_other"
+        },
+        {
+          "name": "Lucid Software Inc.",
+          "amount": 15.0,
           "category": "misc_other"
         },
         {
@@ -314,7 +435,7 @@
     },
     {
       "name": "SoFi Savings",
-      "balance": 151.82,
+      "balance": 201.82,
       "type": "depository",
       "subtype": "savings",
       "limit": null,
@@ -322,18 +443,48 @@
     },
     {
       "name": "Blue Cash Preferred\u00ae",
-      "balance": 1630.81,
+      "balance": 1745.45,
       "type": "credit",
       "subtype": "credit card",
       "limit": 3000.0,
       "transactions": [
         {
-          "name": "Advance Auto Parts",
+          "name": "Chipotle Mexican Grill",
+          "amount": 14.07,
+          "category": "dining_out"
+        },
+        {
+          "name": "FIL-A",
+          "amount": 18.59,
+          "category": "misc_other"
+        },
+        {
+          "name": "URBAN FARMHOUSE MARKET AND CAF",
+          "amount": 9.0,
+          "category": "misc_other"
+        },
+        {
+          "name": "Aldi",
+          "amount": 22.21,
+          "category": "groceries"
+        },
+        {
+          "name": "AplPay ADVANCE AUTO",
           "amount": 29.46,
           "category": "misc_other"
         },
         {
-          "name": "CVSPHARMACY",
+          "name": "AplPay THE VITAMIN SWINCHESTER",
+          "amount": 3.83,
+          "category": "misc_other"
+        },
+        {
+          "name": "AplPay WAWA 6623 662WINCHESTER",
+          "amount": 29.14,
+          "category": "gas"
+        },
+        {
+          "name": "CVS",
           "amount": 20.79,
           "category": "misc_other"
         },
@@ -343,29 +494,24 @@
           "category": "dining_out"
         },
         {
-          "name": "PICTA PHOTO",
+          "name": "Kroger",
+          "amount": 43.66,
+          "category": "groceries"
+        },
+        {
+          "name": "AplPay PHOTOPRINT ONNEWARK DE",
           "amount": 28.29,
           "category": "misc_other"
         },
         {
-          "name": "VINTAGE IRON",
-          "amount": 20.0,
-          "category": "partying"
-        },
-        {
-          "name": "Vitamin Shoppe",
-          "amount": 3.83,
-          "category": "gym"
-        },
-        {
-          "name": "WAWA STORE",
-          "amount": 29.14,
-          "category": "gas"
-        },
-        {
-          "name": "Target",
+          "name": "AplPay TARGET",
           "amount": 16.14,
           "category": "groceries"
+        },
+        {
+          "name": "AplPay VINTAGE IRON",
+          "amount": 20.0,
+          "category": "partying"
         },
         {
           "name": "Walmart",
@@ -430,7 +576,13 @@
       "type": "credit",
       "subtype": "credit card",
       "limit": 10800.0,
-      "transactions": []
+      "transactions": [
+        {
+          "name": "DOORDASH",
+          "amount": 22.69,
+          "category": "dining_out"
+        }
+      ]
     }
   ],
   "caps": {
@@ -451,8 +603,8 @@
   "goals": {
     "target_checking_balance": 1500.0,
     "target_savings_balance": 3000.0,
-    "actual_checking_balance": 2283.23,
-    "actual_savings_balance": 151.82
+    "actual_checking_balance": 455.74,
+    "actual_savings_balance": 201.82
   },
   "debt": {
     "delta_amex": {
@@ -471,7 +623,7 @@
       "account_keywords": [
         "BLUE CASH"
       ],
-      "current_balance": 1630.81
+      "current_balance": 1745.45
     }
   },
   "plans": [
