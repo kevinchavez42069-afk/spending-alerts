@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "period_start": "2026-11-25",
-  "period_end": "2026-12-02",
+  "period_end": "2026-12-03",
   "categories": {
     "fixed_costs": {
       "rent": 827.49
@@ -9,15 +9,15 @@
     "variable_needs": {
       "groceries": 89.97,
       "gas": 44.59,
-      "parking": 24.569999999999997,
+      "parking": 29.019999999999996,
       "subscriptions": 20.0
     },
     "variable_wants": {
       "partying": 79.07,
-      "dining_out": 82.4,
-      "slop": 4.24,
+      "dining_out": 103.32000000000001,
+      "slop": 8.89,
       "gym": 0.0,
-      "misc_other": 682.5099999999999
+      "misc_other": 757.4699999999999
     }
   },
   "categories_detail": {
@@ -71,6 +71,11 @@
         }
       ],
       "parking": [
+        {
+          "name": "City of Richmond/Parkh",
+          "amount": 4.45,
+          "account": "SoFi Checking"
+        },
         {
           "name": "City of Richmond/Parkh",
           "amount": 2.32,
@@ -140,6 +145,16 @@
           "account": "SoFi Checking"
         },
         {
+          "name": "GrubHub",
+          "amount": 11.92,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "AplPay TST* URBAN FARICHMOND",
+          "amount": 9.0,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
           "name": "Chipotle Mexican Grill",
           "amount": 14.07,
           "account": "Blue Cash Preferred\u00ae"
@@ -160,15 +175,15 @@
           "name": "ESSENTIAL EXPRESS",
           "amount": 4.24,
           "account": "SoFi Checking"
+        },
+        {
+          "name": "VILLAGE MARKET",
+          "amount": 4.65,
+          "account": "Blue Cash Preferred\u00ae"
         }
       ],
       "gym": [],
       "misc_other": [
-        {
-          "name": "Lucid Software Inc.",
-          "amount": 15.0,
-          "account": "SoFi Checking"
-        },
         {
           "name": "Patreon* Membership",
           "amount": 10.0,
@@ -190,6 +205,11 @@
           "account": "SoFi Checking"
         },
         {
+          "name": "Lucid Software Inc.",
+          "amount": 15.0,
+          "account": "SoFi Checking"
+        },
+        {
           "name": "BRIGHT BOX - NICK",
           "amount": 13.57,
           "account": "SoFi Checking"
@@ -205,24 +225,44 @@
           "account": "SoFi Checking"
         },
         {
-          "name": "VCU REC WELL",
+          "name": "URBAN FARMHOUSE MARKET AND CAF",
+          "amount": 10.24,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "AMAZON.COM AMZN.COM/BILL",
+          "amount": 12.71,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "Interest Charge on Promotional Balances",
+          "amount": 0.23,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "Interest Charge on Purchases",
+          "amount": 43.91,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "NATES BAGELS - CARY STREET",
+          "amount": 16.87,
+          "account": "Blue Cash Preferred\u00ae"
+        },
+        {
+          "name": "VCU REC WELL 00-0802RICHMOND",
           "amount": 35.0,
           "account": "Delta SkyMiles\u00ae Gold Card"
+        },
+        {
+          "name": "Chick-fil-A",
+          "amount": 18.59,
+          "account": "Blue Cash Preferred\u00ae"
         },
         {
           "name": "AplPay DD *DOORDASAN FRANCISCO",
           "amount": 22.69,
           "account": "Delta SkyMiles\u00ae Gold Card"
-        },
-        {
-          "name": "FIL-A",
-          "amount": 18.59,
-          "account": "Blue Cash Preferred\u00ae"
-        },
-        {
-          "name": "URBAN FARMHOUSE MARKET AND CAF",
-          "amount": 9.0,
-          "account": "Blue Cash Preferred\u00ae"
         },
         {
           "name": "AplPay ADVANCE AUTO",
@@ -279,11 +319,6 @@
   },
   "unmatched_transactions": [
     {
-      "name": "Lucid Software Inc.",
-      "amount": 15.0,
-      "account": "SoFi Checking"
-    },
-    {
       "name": "Patreon* Membership",
       "amount": 10.0,
       "account": "SoFi Checking"
@@ -304,6 +339,11 @@
       "account": "SoFi Checking"
     },
     {
+      "name": "Lucid Software Inc.",
+      "amount": 15.0,
+      "account": "SoFi Checking"
+    },
+    {
       "name": "BRIGHT BOX - NICK",
       "amount": 13.57,
       "account": "SoFi Checking"
@@ -319,24 +359,44 @@
       "account": "SoFi Checking"
     },
     {
-      "name": "VCU REC WELL",
+      "name": "URBAN FARMHOUSE MARKET AND CAF",
+      "amount": 10.24,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "AMAZON.COM AMZN.COM/BILL",
+      "amount": 12.71,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "Interest Charge on Promotional Balances",
+      "amount": 0.23,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "Interest Charge on Purchases",
+      "amount": 43.91,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "NATES BAGELS - CARY STREET",
+      "amount": 16.87,
+      "account": "Blue Cash Preferred\u00ae"
+    },
+    {
+      "name": "VCU REC WELL 00-0802RICHMOND",
       "amount": 35.0,
       "account": "Delta SkyMiles\u00ae Gold Card"
+    },
+    {
+      "name": "Chick-fil-A",
+      "amount": 18.59,
+      "account": "Blue Cash Preferred\u00ae"
     },
     {
       "name": "AplPay DD *DOORDASAN FRANCISCO",
       "amount": 22.69,
       "account": "Delta SkyMiles\u00ae Gold Card"
-    },
-    {
-      "name": "FIL-A",
-      "amount": 18.59,
-      "account": "Blue Cash Preferred\u00ae"
-    },
-    {
-      "name": "URBAN FARMHOUSE MARKET AND CAF",
-      "amount": 9.0,
-      "account": "Blue Cash Preferred\u00ae"
     },
     {
       "name": "AplPay ADVANCE AUTO",
@@ -392,16 +452,11 @@
   "accounts": [
     {
       "name": "SoFi Checking",
-      "balance": 440.99,
+      "balance": 207.74,
       "type": "depository",
       "subtype": "checking",
       "limit": null,
       "transactions": [
-        {
-          "name": "Lucid Software Inc.",
-          "amount": 15.0,
-          "category": "misc_other"
-        },
         {
           "name": "Patreon* Membership",
           "amount": 10.0,
@@ -423,14 +478,9 @@
           "category": "subscriptions"
         },
         {
-          "name": "AppFolio, Inc. F",
-          "amount": 2.49,
-          "category": "rent"
-        },
-        {
-          "name": "CVA Properties L",
-          "amount": 825.0,
-          "category": "rent"
+          "name": "City of Richmond/Parkh",
+          "amount": 4.45,
+          "category": "parking"
         },
         {
           "name": "ESSENTIAL EXPRESS",
@@ -446,6 +496,21 @@
           "name": "RH BROKERAGE DEPOSIT",
           "amount": 139.78,
           "category": "misc_other"
+        },
+        {
+          "name": "Lucid Software Inc.",
+          "amount": 15.0,
+          "category": "misc_other"
+        },
+        {
+          "name": "AppFolio, Inc. F",
+          "amount": 2.49,
+          "category": "rent"
+        },
+        {
+          "name": "CVA Properties L",
+          "amount": 825.0,
+          "category": "rent"
         },
         {
           "name": "BRIGHT BOX - NICK",
@@ -509,15 +574,55 @@
     },
     {
       "name": "Blue Cash Preferred\u00ae",
-      "balance": 1811.32,
+      "balance": 1909.83,
       "type": "credit",
       "subtype": "credit card",
       "limit": 3000.0,
       "transactions": [
         {
-          "name": "AplPay ALDI INC 0004RICHMOND",
-          "amount": 22.21,
-          "category": "groceries"
+          "name": "URBAN FARMHOUSE MARKET AND CAF",
+          "amount": 10.24,
+          "category": "misc_other"
+        },
+        {
+          "name": "AMAZON.COM AMZN.COM/BILL",
+          "amount": 12.71,
+          "category": "misc_other"
+        },
+        {
+          "name": "GrubHub",
+          "amount": 11.92,
+          "category": "dining_out"
+        },
+        {
+          "name": "Interest Charge on Promotional Balances",
+          "amount": 0.23,
+          "category": "misc_other"
+        },
+        {
+          "name": "Interest Charge on Purchases",
+          "amount": 43.91,
+          "category": "misc_other"
+        },
+        {
+          "name": "NATES BAGELS - CARY STREET",
+          "amount": 16.87,
+          "category": "misc_other"
+        },
+        {
+          "name": "VILLAGE MARKET",
+          "amount": 4.65,
+          "category": "slop"
+        },
+        {
+          "name": "AplPay TST* URBAN FARICHMOND",
+          "amount": 9.0,
+          "category": "dining_out"
+        },
+        {
+          "name": "Chick-fil-A",
+          "amount": 18.59,
+          "category": "misc_other"
         },
         {
           "name": "Chipotle Mexican Grill",
@@ -525,19 +630,14 @@
           "category": "dining_out"
         },
         {
-          "name": "FIL-A",
-          "amount": 18.59,
-          "category": "misc_other"
+          "name": "AplPay ALDI INC 0004RICHMOND",
+          "amount": 22.21,
+          "category": "groceries"
         },
         {
           "name": "Kroger",
           "amount": 43.66,
           "category": "groceries"
-        },
-        {
-          "name": "URBAN FARMHOUSE MARKET AND CAF",
-          "amount": 9.0,
-          "category": "misc_other"
         },
         {
           "name": "AplPay ADVANCE AUTO",
@@ -638,13 +738,13 @@
     },
     {
       "name": "Delta SkyMiles\u00ae Gold Card",
-      "balance": 3215.32,
+      "balance": 3250.32,
       "type": "credit",
       "subtype": "credit card",
       "limit": 10800.0,
       "transactions": [
         {
-          "name": "VCU REC WELL",
+          "name": "VCU REC WELL 00-0802RICHMOND",
           "amount": 35.0,
           "category": "misc_other"
         },
@@ -674,7 +774,7 @@
   "goals": {
     "target_checking_balance": 1500.0,
     "target_savings_balance": 3000.0,
-    "actual_checking_balance": 440.99,
+    "actual_checking_balance": 207.74,
     "actual_savings_balance": 203.3
   },
   "debt": {
@@ -686,7 +786,7 @@
         "DELTA",
         "SKYMILES"
       ],
-      "current_balance": 3215.32
+      "current_balance": 3250.32
     },
     "blue_cash_preferred": {
       "pay_in_full": true,
@@ -694,7 +794,7 @@
       "account_keywords": [
         "BLUE CASH"
       ],
-      "current_balance": 1811.32
+      "current_balance": 1909.83
     }
   },
   "plans": [
